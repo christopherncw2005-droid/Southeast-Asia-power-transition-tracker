@@ -1,0 +1,673 @@
+area,area_role,month_of_year,month_name,source,avg_share_pct,avg_generation_twh,years_averaged
+ASEAN,Benchmark,1,Jan,Clean,21.2,22.918,7
+ASEAN,Benchmark,2,Feb,Clean,22.7,22.481,7
+ASEAN,Benchmark,3,Mar,Clean,20.9,23.121,7
+ASEAN,Benchmark,4,Apr,Clean,21.5,23.251,7
+ASEAN,Benchmark,5,May,Clean,22.7,25.732,7
+ASEAN,Benchmark,6,Jun,Clean,25.2,29.012,7
+ASEAN,Benchmark,7,Jul,Clean,26.9,32.435,7
+ASEAN,Benchmark,8,Aug,Clean,28.2,34.048,7
+ASEAN,Benchmark,9,Sep,Clean,28.1,31.310,7
+ASEAN,Benchmark,10,Oct,Clean,27.6,30.459,7
+ASEAN,Benchmark,11,Nov,Clean,25.2,27.694,7
+ASEAN,Benchmark,12,Dec,Clean,24.2,27.307,7
+ASEAN,Benchmark,1,Jan,Coal,49.2,52.951,7
+ASEAN,Benchmark,2,Feb,Coal,47.3,46.989,7
+ASEAN,Benchmark,3,Mar,Coal,48.8,53.908,7
+ASEAN,Benchmark,4,Apr,Coal,48.1,51.934,7
+ASEAN,Benchmark,5,May,Coal,47.6,53.881,7
+ASEAN,Benchmark,6,Jun,Coal,46.2,52.866,7
+ASEAN,Benchmark,7,Jul,Coal,45.7,54.740,7
+ASEAN,Benchmark,8,Aug,Coal,45.0,54.114,7
+ASEAN,Benchmark,9,Sep,Coal,44.6,49.511,7
+ASEAN,Benchmark,10,Oct,Coal,44.5,48.936,7
+ASEAN,Benchmark,11,Nov,Coal,46.2,50.603,7
+ASEAN,Benchmark,12,Dec,Coal,48.3,54.613,7
+ASEAN,Benchmark,1,Jan,Gas,27.7,29.571,7
+ASEAN,Benchmark,2,Feb,Gas,28.7,28.183,7
+ASEAN,Benchmark,3,Mar,Gas,28.9,31.590,7
+ASEAN,Benchmark,4,Apr,Gas,28.9,30.922,7
+ASEAN,Benchmark,5,May,Gas,28.1,31.593,7
+ASEAN,Benchmark,6,Jun,Gas,27.0,30.665,7
+ASEAN,Benchmark,7,Jul,Gas,26.0,30.918,7
+ASEAN,Benchmark,8,Aug,Gas,25.3,30.174,7
+ASEAN,Benchmark,9,Sep,Gas,25.9,28.493,7
+ASEAN,Benchmark,10,Oct,Gas,26.4,28.813,7
+ASEAN,Benchmark,11,Nov,Gas,27.1,29.514,7
+ASEAN,Benchmark,12,Dec,Gas,26.0,29.205,7
+ASEAN,Benchmark,1,Jan,Hydro,11.8,12.711,7
+ASEAN,Benchmark,2,Feb,Hydro,13.3,13.033,7
+ASEAN,Benchmark,3,Mar,Hydro,11.7,12.894,7
+ASEAN,Benchmark,4,Apr,Hydro,12.6,13.555,7
+ASEAN,Benchmark,5,May,Hydro,14.3,16.186,7
+ASEAN,Benchmark,6,Jun,Hydro,16.9,19.486,7
+ASEAN,Benchmark,7,Jul,Hydro,18.8,22.678,7
+ASEAN,Benchmark,8,Aug,Hydro,20.0,24.110,7
+ASEAN,Benchmark,9,Sep,Hydro,20.0,22.228,7
+ASEAN,Benchmark,10,Oct,Hydro,19.4,21.313,7
+ASEAN,Benchmark,11,Nov,Hydro,16.4,17.958,7
+ASEAN,Benchmark,12,Dec,Hydro,14.9,16.746,7
+ASEAN,Benchmark,1,Jan,Solar,2.6,2.823,7
+ASEAN,Benchmark,2,Feb,Solar,2.7,2.785,7
+ASEAN,Benchmark,3,Mar,Solar,3.1,3.575,7
+ASEAN,Benchmark,4,Apr,Solar,2.9,3.300,7
+ASEAN,Benchmark,5,May,Solar,2.9,3.367,7
+ASEAN,Benchmark,6,Jun,Solar,2.8,3.275,7
+ASEAN,Benchmark,7,Jul,Solar,2.7,3.273,7
+ASEAN,Benchmark,8,Aug,Solar,2.9,3.547,7
+ASEAN,Benchmark,9,Sep,Solar,2.6,2.929,7
+ASEAN,Benchmark,10,Oct,Solar,2.7,3.069,7
+ASEAN,Benchmark,11,Nov,Solar,2.6,2.933,7
+ASEAN,Benchmark,12,Dec,Solar,2.7,3.150,7
+ASEAN,Benchmark,1,Jan,Wind,1.4,1.522,7
+ASEAN,Benchmark,2,Feb,Wind,1.2,1.182,7
+ASEAN,Benchmark,3,Mar,Wind,0.9,1.050,7
+ASEAN,Benchmark,4,Apr,Wind,0.7,0.793,7
+ASEAN,Benchmark,5,May,Wind,0.6,0.680,7
+ASEAN,Benchmark,6,Jun,Wind,0.7,0.842,7
+ASEAN,Benchmark,7,Jul,Wind,0.9,1.069,7
+ASEAN,Benchmark,8,Aug,Wind,0.7,0.917,7
+ASEAN,Benchmark,9,Sep,Wind,0.7,0.838,7
+ASEAN,Benchmark,10,Oct,Wind,0.7,0.750,7
+ASEAN,Benchmark,11,Nov,Wind,1.3,1.436,7
+ASEAN,Benchmark,12,Dec,Wind,1.3,1.552,7
+Asia,Benchmark,1,Jan,Clean,25.4,302.664,7
+Asia,Benchmark,2,Feb,Clean,29.6,304.484,7
+Asia,Benchmark,3,Mar,Clean,29.9,345.496,7
+Asia,Benchmark,4,Apr,Clean,32.3,353.857,7
+Asia,Benchmark,5,May,Clean,34.4,393.640,7
+Asia,Benchmark,6,Jun,Clean,34.3,412.966,7
+Asia,Benchmark,7,Jul,Clean,33.6,447.812,7
+Asia,Benchmark,8,Aug,Clean,32.6,439.601,7
+Asia,Benchmark,9,Sep,Clean,33.9,409.292,7
+Asia,Benchmark,10,Oct,Clean,34.1,391.665,7
+Asia,Benchmark,11,Nov,Clean,31.2,358.173,7
+Asia,Benchmark,12,Dec,Clean,28.3,359.631,7
+Asia,Benchmark,1,Jan,Coal,61.4,723.193,7
+Asia,Benchmark,2,Feb,Coal,57.2,583.068,7
+Asia,Benchmark,3,Mar,Coal,57.4,655.441,7
+Asia,Benchmark,4,Apr,Coal,55.4,599.294,7
+Asia,Benchmark,5,May,Coal,53.7,607.427,7
+Asia,Benchmark,6,Jun,Coal,53.8,639.250,7
+Asia,Benchmark,7,Jul,Coal,54.3,715.529,7
+Asia,Benchmark,8,Aug,Coal,55.1,734.796,7
+Asia,Benchmark,9,Sep,Coal,54.0,644.772,7
+Asia,Benchmark,10,Oct,Coal,54.0,614.104,7
+Asia,Benchmark,11,Nov,Coal,56.7,643.771,7
+Asia,Benchmark,12,Dec,Coal,59.5,746.385,7
+Asia,Benchmark,1,Jan,Gas,11.6,136.266,7
+Asia,Benchmark,2,Feb,Gas,11.9,119.869,7
+Asia,Benchmark,3,Mar,Gas,11.4,129.181,7
+Asia,Benchmark,4,Apr,Gas,10.9,117.977,7
+Asia,Benchmark,5,May,Gas,10.5,118.801,7
+Asia,Benchmark,6,Jun,Gas,10.5,124.229,7
+Asia,Benchmark,7,Jul,Gas,10.7,140.686,7
+Asia,Benchmark,8,Aug,Gas,10.8,143.693,7
+Asia,Benchmark,9,Sep,Gas,10.6,126.106,7
+Asia,Benchmark,10,Oct,Gas,10.6,119.733,7
+Asia,Benchmark,11,Nov,Gas,10.8,122.060,7
+Asia,Benchmark,12,Dec,Gas,10.8,135.161,7
+Asia,Benchmark,1,Jan,Hydro,8.7,102.208,7
+Asia,Benchmark,2,Feb,Hydro,10.2,102.264,7
+Asia,Benchmark,3,Mar,Hydro,9.9,111.748,7
+Asia,Benchmark,4,Apr,Hydro,11.3,121.704,7
+Asia,Benchmark,5,May,Hydro,13.5,152.364,7
+Asia,Benchmark,6,Jun,Hydro,15.5,184.710,7
+Asia,Benchmark,7,Jul,Hydro,16.3,213.135,7
+Asia,Benchmark,8,Aug,Hydro,16.1,213.530,7
+Asia,Benchmark,9,Sep,Hydro,16.4,195.553,7
+Asia,Benchmark,10,Oct,Hydro,15.2,171.957,7
+Asia,Benchmark,11,Nov,Hydro,11.4,129.591,7
+Asia,Benchmark,12,Dec,Hydro,9.4,117.873,7
+Asia,Benchmark,1,Jan,Solar,4.1,50.324,7
+Asia,Benchmark,2,Feb,Solar,5.2,55.584,7
+Asia,Benchmark,3,Mar,Solar,5.7,68.202,7
+Asia,Benchmark,4,Apr,Solar,6.4,72.556,7
+Asia,Benchmark,5,May,Solar,6.7,78.560,7
+Asia,Benchmark,6,Jun,Solar,6.3,78.741,7
+Asia,Benchmark,7,Jul,Solar,5.9,81.254,7
+Asia,Benchmark,8,Aug,Solar,5.9,82.231,7
+Asia,Benchmark,9,Sep,Solar,5.9,73.660,7
+Asia,Benchmark,10,Oct,Solar,5.9,69.161,7
+Asia,Benchmark,11,Nov,Solar,5.4,63.460,7
+Asia,Benchmark,12,Dec,Solar,4.8,62.344,7
+Asia,Benchmark,1,Jan,Wind,5.7,68.589,7
+Asia,Benchmark,2,Feb,Wind,6.6,69.364,7
+Asia,Benchmark,3,Mar,Wind,6.9,81.278,7
+Asia,Benchmark,4,Apr,Wind,7.1,78.854,7
+Asia,Benchmark,5,May,Wind,7.0,80.867,7
+Asia,Benchmark,6,Jun,Wind,5.7,68.987,7
+Asia,Benchmark,7,Jul,Wind,5.0,68.218,7
+Asia,Benchmark,8,Aug,Wind,4.3,58.760,7
+Asia,Benchmark,9,Sep,Wind,4.9,60.476,7
+Asia,Benchmark,10,Oct,Wind,5.9,68.566,7
+Asia,Benchmark,11,Nov,Wind,7.0,81.412,7
+Asia,Benchmark,12,Dec,Wind,6.9,88.202,7
+China,Benchmark,1,Jan,Clean,26.8,199.367,7
+China,Benchmark,2,Feb,Clean,33.2,203.801,7
+China,Benchmark,3,Mar,Clean,33.0,234.144,7
+China,Benchmark,4,Apr,Clean,35.8,239.984,7
+China,Benchmark,5,May,Clean,37.7,264.150,7
+China,Benchmark,6,Jun,Clean,37.1,277.768,7
+China,Benchmark,7,Jul,Clean,35.7,301.039,7
+China,Benchmark,8,Aug,Clean,34.0,290.375,7
+China,Benchmark,9,Sep,Clean,36.4,273.414,7
+China,Benchmark,10,Oct,Clean,37.6,268.757,7
+China,Benchmark,11,Nov,Clean,33.9,247.758,7
+China,Benchmark,12,Dec,Clean,30.0,245.398,7
+China,Benchmark,1,Jan,Coal,68.9,502.766,7
+China,Benchmark,2,Feb,Coal,63.2,381.634,7
+China,Benchmark,3,Mar,Coal,63.1,440.170,7
+China,Benchmark,4,Apr,Coal,60.2,395.175,7
+China,Benchmark,5,May,Coal,58.3,401.834,7
+China,Benchmark,6,Jun,Coal,58.8,432.418,7
+China,Benchmark,7,Jul,Coal,59.9,497.443,7
+China,Benchmark,8,Aug,Coal,61.3,516.566,7
+China,Benchmark,9,Sep,Coal,59.4,439.736,7
+China,Benchmark,10,Oct,Coal,58.5,413.165,7
+China,Benchmark,11,Nov,Coal,62.0,445.278,7
+China,Benchmark,12,Dec,Coal,65.9,527.613,7
+China,Benchmark,1,Jan,Gas,3.3,23.974,7
+China,Benchmark,2,Feb,Gas,3.0,18.177,7
+China,Benchmark,3,Mar,Gas,3.1,21.803,7
+China,Benchmark,4,Apr,Gas,3.1,20.318,7
+China,Benchmark,5,May,Gas,3.0,20.986,7
+China,Benchmark,6,Jun,Gas,3.1,23.058,7
+China,Benchmark,7,Jul,Gas,3.6,30.280,7
+China,Benchmark,8,Aug,Gas,3.7,31.711,7
+China,Benchmark,9,Sep,Gas,3.3,24.553,7
+China,Benchmark,10,Oct,Gas,2.9,20.893,7
+China,Benchmark,11,Nov,Gas,3.1,22.622,7
+China,Benchmark,12,Dec,Gas,3.2,26.135,7
+China,Benchmark,1,Jan,Hydro,9.3,68.060,7
+China,Benchmark,2,Feb,Hydro,11.5,67.871,7
+China,Benchmark,3,Mar,Hydro,10.9,74.729,7
+China,Benchmark,4,Apr,Hydro,12.3,80.086,7
+China,Benchmark,5,May,Hydro,14.6,100.570,7
+China,Benchmark,6,Jun,Hydro,17.1,125.920,7
+China,Benchmark,7,Jul,Hydro,17.7,145.380,7
+China,Benchmark,8,Aug,Hydro,17.0,142.142,7
+China,Benchmark,9,Sep,Hydro,17.7,130.828,7
+China,Benchmark,10,Oct,Hydro,16.9,118.288,7
+China,Benchmark,11,Nov,Hydro,12.1,86.698,7
+China,Benchmark,12,Dec,Hydro,9.6,77.305,7
+China,Benchmark,1,Jan,Solar,4.1,31.310,7
+China,Benchmark,2,Feb,Solar,5.4,34.852,7
+China,Benchmark,3,Mar,Solar,5.7,42.273,7
+China,Benchmark,4,Apr,Solar,6.6,45.909,7
+China,Benchmark,5,May,Solar,7.0,50.897,7
+China,Benchmark,6,Jun,Solar,6.8,52.776,7
+China,Benchmark,7,Jul,Solar,6.3,56.310,7
+China,Benchmark,8,Aug,Solar,6.3,56.488,7
+China,Benchmark,9,Sep,Solar,6.3,49.629,7
+China,Benchmark,10,Oct,Solar,6.1,44.961,7
+China,Benchmark,11,Nov,Solar,5.5,41.705,7
+China,Benchmark,12,Dec,Solar,4.8,40.860,7
+China,Benchmark,1,Jan,Wind,8.0,60.400,7
+China,Benchmark,2,Feb,Wind,9.9,62.093,7
+China,Benchmark,3,Mar,Wind,10.3,73.805,7
+China,Benchmark,4,Apr,Wind,10.6,71.502,7
+China,Benchmark,5,May,Wind,9.9,69.733,7
+China,Benchmark,6,Jun,Wind,7.4,55.829,7
+China,Benchmark,7,Jul,Wind,6.2,53.261,7
+China,Benchmark,8,Aug,Wind,5.3,45.640,7
+China,Benchmark,9,Sep,Wind,6.6,50.438,7
+China,Benchmark,10,Oct,Wind,8.6,61.894,7
+China,Benchmark,11,Nov,Wind,10.0,73.912,7
+China,Benchmark,12,Dec,Wind,9.6,78.794,7
+India,Benchmark,1,Jan,Clean,20.6,26.546,7
+India,Benchmark,2,Feb,Clean,21.0,25.841,7
+India,Benchmark,3,Mar,Clean,21.6,29.505,7
+India,Benchmark,4,Apr,Clean,22.4,29.884,7
+India,Benchmark,5,May,Clean,26.3,36.924,7
+India,Benchmark,6,Jun,Clean,28.7,40.329,7
+India,Benchmark,7,Jul,Clean,31.4,44.909,7
+India,Benchmark,8,Aug,Clean,32.7,46.534,7
+India,Benchmark,9,Sep,Clean,31.1,42.528,7
+India,Benchmark,10,Oct,Clean,26.3,34.410,7
+India,Benchmark,11,Nov,Clean,23.2,28.005,7
+India,Benchmark,12,Dec,Clean,22.6,29.497,7
+India,Benchmark,1,Jan,Coal,77.3,99.116,7
+India,Benchmark,2,Feb,Coal,76.8,93.741,7
+India,Benchmark,3,Mar,Coal,76.1,103.286,7
+India,Benchmark,4,Apr,Coal,74.8,100.873,7
+India,Benchmark,5,May,Coal,70.9,99.946,7
+India,Benchmark,6,Jun,Coal,68.6,96.644,7
+India,Benchmark,7,Jul,Coal,66.3,94.084,7
+India,Benchmark,8,Aug,Coal,65.0,92.254,7
+India,Benchmark,9,Sep,Coal,66.5,90.674,7
+India,Benchmark,10,Oct,Coal,71.3,93.530,7
+India,Benchmark,11,Nov,Coal,74.7,89.768,7
+India,Benchmark,12,Dec,Coal,75.5,97.760,7
+India,Benchmark,1,Jan,Gas,2.2,2.657,7
+India,Benchmark,2,Feb,Gas,2.2,2.547,7
+India,Benchmark,3,Mar,Gas,2.3,2.954,7
+India,Benchmark,4,Apr,Gas,2.8,3.544,7
+India,Benchmark,5,May,Gas,2.8,3.766,7
+India,Benchmark,6,Jun,Gas,2.7,3.667,7
+India,Benchmark,7,Jul,Gas,2.3,3.121,7
+India,Benchmark,8,Aug,Gas,2.3,3.169,7
+India,Benchmark,9,Sep,Gas,2.4,3.106,7
+India,Benchmark,10,Oct,Gas,2.4,3.035,7
+India,Benchmark,11,Nov,Gas,2.1,2.351,7
+India,Benchmark,12,Dec,Gas,1.9,2.374,7
+India,Benchmark,1,Jan,Hydro,6.5,8.162,7
+India,Benchmark,2,Feb,Hydro,6.6,7.873,7
+India,Benchmark,3,Mar,Hydro,6.9,9.164,7
+India,Benchmark,4,Apr,Hydro,7.9,10.239,7
+India,Benchmark,5,May,Hydro,9.9,13.556,7
+India,Benchmark,6,Jun,Hydro,11.6,16.032,7
+India,Benchmark,7,Jul,Hydro,13.9,19.661,7
+India,Benchmark,8,Aug,Hydro,16.2,22.784,7
+India,Benchmark,9,Sep,Hydro,15.8,21.248,7
+India,Benchmark,10,Oct,Hydro,12.2,15.740,7
+India,Benchmark,11,Nov,Hydro,8.4,9.890,7
+India,Benchmark,12,Dec,Hydro,6.9,8.764,7
+India,Benchmark,1,Jan,Solar,6.0,8.012,7
+India,Benchmark,2,Feb,Solar,6.9,8.674,7
+India,Benchmark,3,Mar,Solar,7.4,10.377,7
+India,Benchmark,4,Apr,Solar,7.2,10.058,7
+India,Benchmark,5,May,Solar,7.0,10.210,7
+India,Benchmark,6,Jun,Solar,6.4,9.313,7
+India,Benchmark,7,Jul,Solar,5.7,8.377,7
+India,Benchmark,8,Aug,Solar,5.9,8.632,7
+India,Benchmark,9,Sep,Solar,6.4,9.135,7
+India,Benchmark,10,Oct,Solar,7.3,9.856,7
+India,Benchmark,11,Nov,Solar,7.2,8.974,7
+India,Benchmark,12,Dec,Solar,7.1,9.546,7
+India,Benchmark,1,Jan,Wind,3.1,3.980,7
+India,Benchmark,2,Feb,Wind,2.9,3.603,7
+India,Benchmark,3,Mar,Wind,2.9,3.966,7
+India,Benchmark,4,Apr,Wind,3.2,4.336,7
+India,Benchmark,5,May,Wind,5.8,8.163,7
+India,Benchmark,6,Jun,Wind,7.4,10.383,7
+India,Benchmark,7,Jul,Wind,8.3,11.950,7
+India,Benchmark,8,Aug,Wind,7.4,10.422,7
+India,Benchmark,9,Sep,Wind,5.4,7.441,7
+India,Benchmark,10,Oct,Wind,2.8,3.670,7
+India,Benchmark,11,Nov,Wind,2.7,3.276,7
+India,Benchmark,12,Dec,Wind,3.4,4.458,7
+Malaysia,ASEAN member,1,Jan,Clean,20.3,2.924,7
+Malaysia,ASEAN member,2,Feb,Clean,19.8,2.672,7
+Malaysia,ASEAN member,3,Mar,Clean,18.8,2.840,7
+Malaysia,ASEAN member,4,Apr,Clean,19.1,2.749,7
+Malaysia,ASEAN member,5,May,Clean,18.7,2.846,7
+Malaysia,ASEAN member,6,Jun,Clean,18.5,2.666,7
+Malaysia,ASEAN member,7,Jul,Clean,19.1,2.866,7
+Malaysia,ASEAN member,8,Aug,Clean,19.8,2.985,7
+Malaysia,ASEAN member,9,Sep,Clean,19.8,2.862,7
+Malaysia,ASEAN member,10,Oct,Clean,20.0,3.032,7
+Malaysia,ASEAN member,11,Nov,Clean,19.9,2.891,7
+Malaysia,ASEAN member,12,Dec,Clean,20.5,3.015,7
+Malaysia,ASEAN member,1,Jan,Coal,45.1,6.457,7
+Malaysia,ASEAN member,2,Feb,Coal,44.6,5.984,7
+Malaysia,ASEAN member,3,Mar,Coal,46.9,7.015,7
+Malaysia,ASEAN member,4,Apr,Coal,47.0,6.726,7
+Malaysia,ASEAN member,5,May,Coal,47.8,7.224,7
+Malaysia,ASEAN member,6,Jun,Coal,47.4,6.788,7
+Malaysia,ASEAN member,7,Jul,Coal,47.5,7.070,7
+Malaysia,ASEAN member,8,Aug,Coal,47.2,7.074,7
+Malaysia,ASEAN member,9,Sep,Coal,46.6,6.724,7
+Malaysia,ASEAN member,10,Oct,Coal,46.1,6.936,7
+Malaysia,ASEAN member,11,Nov,Coal,45.6,6.567,7
+Malaysia,ASEAN member,12,Dec,Coal,44.9,6.565,7
+Malaysia,ASEAN member,1,Jan,Gas,33.9,4.872,7
+Malaysia,ASEAN member,2,Feb,Gas,35.0,4.702,7
+Malaysia,ASEAN member,3,Mar,Gas,33.5,5.032,7
+Malaysia,ASEAN member,4,Apr,Gas,33.5,4.828,7
+Malaysia,ASEAN member,5,May,Gas,32.9,4.995,7
+Malaysia,ASEAN member,6,Jun,Gas,33.5,4.771,7
+Malaysia,ASEAN member,7,Jul,Gas,32.9,4.919,7
+Malaysia,ASEAN member,8,Aug,Gas,32.5,4.878,7
+Malaysia,ASEAN member,9,Sep,Gas,33.1,4.783,7
+Malaysia,ASEAN member,10,Oct,Gas,33.1,4.996,7
+Malaysia,ASEAN member,11,Nov,Gas,33.6,4.845,7
+Malaysia,ASEAN member,12,Dec,Gas,34.0,4.970,7
+Malaysia,ASEAN member,1,Jan,Hydro,18.4,2.638,7
+Malaysia,ASEAN member,2,Feb,Hydro,17.5,2.358,7
+Malaysia,ASEAN member,3,Mar,Hydro,16.5,2.475,7
+Malaysia,ASEAN member,4,Apr,Hydro,16.7,2.395,7
+Malaysia,ASEAN member,5,May,Hydro,16.4,2.485,7
+Malaysia,ASEAN member,6,Jun,Hydro,16.2,2.314,7
+Malaysia,ASEAN member,7,Jul,Hydro,16.7,2.488,7
+Malaysia,ASEAN member,8,Aug,Hydro,17.3,2.600,7
+Malaysia,ASEAN member,9,Sep,Hydro,17.2,2.489,7
+Malaysia,ASEAN member,10,Oct,Hydro,17.5,2.635,7
+Malaysia,ASEAN member,11,Nov,Hydro,17.6,2.549,7
+Malaysia,ASEAN member,12,Dec,Hydro,18.2,2.662,7
+Malaysia,ASEAN member,1,Jan,Solar,1.6,0.239,7
+Malaysia,ASEAN member,2,Feb,Solar,2.0,0.272,7
+Malaysia,ASEAN member,3,Mar,Solar,2.0,0.317,7
+Malaysia,ASEAN member,4,Apr,Solar,2.0,0.306,7
+Malaysia,ASEAN member,5,May,Solar,2.0,0.312,7
+Malaysia,ASEAN member,6,Jun,Solar,2.0,0.304,7
+Malaysia,ASEAN member,7,Jul,Solar,2.1,0.329,7
+Malaysia,ASEAN member,8,Aug,Solar,2.1,0.336,7
+Malaysia,ASEAN member,9,Sep,Solar,2.2,0.327,7
+Malaysia,ASEAN member,10,Oct,Solar,2.2,0.348,7
+Malaysia,ASEAN member,11,Nov,Solar,2.0,0.295,7
+Malaysia,ASEAN member,12,Dec,Solar,2.0,0.307,7
+Philippines,ASEAN member,1,Jan,Clean,26.5,2.203,7
+Philippines,ASEAN member,2,Feb,Clean,24.0,2.099,7
+Philippines,ASEAN member,3,Mar,Clean,23.3,1.984,7
+Philippines,ASEAN member,4,Apr,Clean,22.0,2.081,7
+Philippines,ASEAN member,5,May,Clean,19.9,1.970,7
+Philippines,ASEAN member,6,Jun,Clean,20.4,2.052,7
+Philippines,ASEAN member,7,Jul,Clean,22.1,2.073,7
+Philippines,ASEAN member,8,Aug,Clean,25.0,2.395,7
+Philippines,ASEAN member,9,Sep,Clean,25.1,2.373,7
+Philippines,ASEAN member,10,Oct,Clean,25.2,2.378,7
+Philippines,ASEAN member,11,Nov,Clean,25.6,2.411,7
+Philippines,ASEAN member,12,Dec,Clean,25.6,2.273,7
+Philippines,ASEAN member,1,Jan,Coal,53.8,4.473,7
+Philippines,ASEAN member,2,Feb,Coal,56.3,4.891,7
+Philippines,ASEAN member,3,Mar,Coal,58.1,4.918,7
+Philippines,ASEAN member,4,Apr,Coal,58.0,5.522,7
+Philippines,ASEAN member,5,May,Coal,59.7,5.892,7
+Philippines,ASEAN member,6,Jun,Coal,59.7,5.977,7
+Philippines,ASEAN member,7,Jul,Coal,59.0,5.494,7
+Philippines,ASEAN member,8,Aug,Coal,57.2,5.440,7
+Philippines,ASEAN member,9,Sep,Coal,57.4,5.409,7
+Philippines,ASEAN member,10,Oct,Coal,58.8,5.507,7
+Philippines,ASEAN member,11,Nov,Coal,57.1,5.346,7
+Philippines,ASEAN member,12,Dec,Coal,55.9,4.947,7
+Philippines,ASEAN member,1,Jan,Gas,18.8,1.538,7
+Philippines,ASEAN member,2,Feb,Gas,19.0,1.619,7
+Philippines,ASEAN member,3,Mar,Gas,17.8,1.483,7
+Philippines,ASEAN member,4,Apr,Gas,19.1,1.757,7
+Philippines,ASEAN member,5,May,Gas,19.2,1.846,7
+Philippines,ASEAN member,6,Jun,Gas,18.5,1.831,7
+Philippines,ASEAN member,7,Jul,Gas,18.0,1.666,7
+Philippines,ASEAN member,8,Aug,Gas,17.2,1.631,7
+Philippines,ASEAN member,9,Sep,Gas,16.8,1.570,7
+Philippines,ASEAN member,10,Oct,Gas,14.7,1.376,7
+Philippines,ASEAN member,11,Nov,Gas,16.6,1.550,7
+Philippines,ASEAN member,12,Dec,Gas,17.5,1.526,7
+Philippines,ASEAN member,1,Jan,Hydro,10.0,0.829,7
+Philippines,ASEAN member,2,Feb,Hydro,8.5,0.740,7
+Philippines,ASEAN member,3,Mar,Hydro,7.4,0.633,7
+Philippines,ASEAN member,4,Apr,Hydro,6.3,0.602,7
+Philippines,ASEAN member,5,May,Hydro,5.8,0.572,7
+Philippines,ASEAN member,6,Jun,Hydro,6.8,0.685,7
+Philippines,ASEAN member,7,Jul,Hydro,8.4,0.792,7
+Philippines,ASEAN member,8,Aug,Hydro,10.8,1.037,7
+Philippines,ASEAN member,9,Sep,Hydro,11.4,1.078,7
+Philippines,ASEAN member,10,Oct,Hydro,10.6,1.006,7
+Philippines,ASEAN member,11,Nov,Hydro,10.4,0.981,7
+Philippines,ASEAN member,12,Dec,Hydro,9.5,0.836,7
+Philippines,ASEAN member,1,Jan,Solar,3.1,0.269,7
+Philippines,ASEAN member,2,Feb,Solar,3.5,0.317,7
+Philippines,ASEAN member,3,Mar,Solar,4.1,0.364,7
+Philippines,ASEAN member,4,Apr,Solar,4.0,0.409,7
+Philippines,ASEAN member,5,May,Solar,3.8,0.397,7
+Philippines,ASEAN member,6,Jun,Solar,3.4,0.356,7
+Philippines,ASEAN member,7,Jul,Solar,3.4,0.326,7
+Philippines,ASEAN member,8,Aug,Solar,3.6,0.365,7
+Philippines,ASEAN member,9,Sep,Solar,3.4,0.334,7
+Philippines,ASEAN member,10,Oct,Solar,3.7,0.364,7
+Philippines,ASEAN member,11,Nov,Solar,3.7,0.364,7
+Philippines,ASEAN member,12,Dec,Solar,3.8,0.348,7
+Philippines,ASEAN member,1,Jan,Wind,2.0,0.164,7
+Philippines,ASEAN member,2,Feb,Wind,1.7,0.144,7
+Philippines,ASEAN member,3,Mar,Wind,1.2,0.105,7
+Philippines,ASEAN member,4,Apr,Wind,0.9,0.086,7
+Philippines,ASEAN member,5,May,Wind,0.5,0.047,7
+Philippines,ASEAN member,6,Jun,Wind,0.3,0.033,7
+Philippines,ASEAN member,7,Jul,Wind,0.4,0.040,7
+Philippines,ASEAN member,8,Aug,Wind,0.7,0.064,7
+Philippines,ASEAN member,9,Sep,Wind,0.6,0.051,7
+Philippines,ASEAN member,10,Oct,Wind,0.9,0.086,7
+Philippines,ASEAN member,11,Nov,Wind,1.5,0.143,7
+Philippines,ASEAN member,12,Dec,Wind,1.9,0.168,7
+Singapore,ASEAN member,1,Jan,Clean,1.0,0.049,7
+Singapore,ASEAN member,2,Feb,Clean,1.3,0.058,7
+Singapore,ASEAN member,3,Mar,Clean,1.3,0.065,7
+Singapore,ASEAN member,4,Apr,Clean,1.3,0.062,7
+Singapore,ASEAN member,5,May,Clean,1.3,0.065,7
+Singapore,ASEAN member,6,Jun,Clean,1.2,0.059,7
+Singapore,ASEAN member,7,Jul,Clean,1.3,0.067,7
+Singapore,ASEAN member,8,Aug,Clean,1.4,0.068,7
+Singapore,ASEAN member,9,Sep,Clean,1.4,0.069,7
+Singapore,ASEAN member,10,Oct,Clean,1.5,0.077,7
+Singapore,ASEAN member,11,Nov,Clean,1.4,0.065,7
+Singapore,ASEAN member,12,Dec,Clean,1.4,0.068,7
+Singapore,ASEAN member,1,Jan,Gas,96.3,4.483,7
+Singapore,ASEAN member,2,Feb,Gas,96.2,4.121,7
+Singapore,ASEAN member,3,Mar,Gas,96.3,4.600,7
+Singapore,ASEAN member,4,Apr,Gas,96.2,4.501,7
+Singapore,ASEAN member,5,May,Gas,96.4,4.713,7
+Singapore,ASEAN member,6,Jun,Gas,96.3,4.540,7
+Singapore,ASEAN member,7,Jul,Gas,96.6,4.720,7
+Singapore,ASEAN member,8,Aug,Gas,96.6,4.692,7
+Singapore,ASEAN member,9,Sep,Gas,96.4,4.521,7
+Singapore,ASEAN member,10,Oct,Gas,96.2,4.666,7
+Singapore,ASEAN member,11,Nov,Gas,96.3,4.503,7
+Singapore,ASEAN member,12,Dec,Gas,96.3,4.552,7
+Singapore,ASEAN member,1,Jan,Solar,1.0,0.049,7
+Singapore,ASEAN member,2,Feb,Solar,1.3,0.058,7
+Singapore,ASEAN member,3,Mar,Solar,1.3,0.065,7
+Singapore,ASEAN member,4,Apr,Solar,1.3,0.062,7
+Singapore,ASEAN member,5,May,Solar,1.3,0.065,7
+Singapore,ASEAN member,6,Jun,Solar,1.2,0.059,7
+Singapore,ASEAN member,7,Jul,Solar,1.3,0.067,7
+Singapore,ASEAN member,8,Aug,Solar,1.4,0.068,7
+Singapore,ASEAN member,9,Sep,Solar,1.4,0.069,7
+Singapore,ASEAN member,10,Oct,Solar,1.5,0.077,7
+Singapore,ASEAN member,11,Nov,Solar,1.4,0.065,7
+Singapore,ASEAN member,12,Dec,Solar,1.4,0.068,7
+Thailand,ASEAN member,1,Jan,Clean,18.3,2.657,7
+Thailand,ASEAN member,2,Feb,Clean,16.6,2.442,7
+Thailand,ASEAN member,3,Mar,Clean,15.2,2.604,7
+Thailand,ASEAN member,4,Apr,Clean,15.0,2.464,7
+Thailand,ASEAN member,5,May,Clean,14.1,2.414,7
+Thailand,ASEAN member,6,Jun,Clean,14.7,2.363,7
+Thailand,ASEAN member,7,Jul,Clean,15.2,2.375,7
+Thailand,ASEAN member,8,Aug,Clean,15.3,2.324,7
+Thailand,ASEAN member,9,Sep,Clean,13.9,2.005,7
+Thailand,ASEAN member,10,Oct,Clean,13.2,1.974,7
+Thailand,ASEAN member,11,Nov,Clean,14.0,2.091,7
+Thailand,ASEAN member,12,Dec,Clean,18.5,2.621,7
+Thailand,ASEAN member,1,Jan,Coal,18.2,2.656,7
+Thailand,ASEAN member,2,Feb,Coal,18.6,2.734,7
+Thailand,ASEAN member,3,Mar,Coal,17.6,3.020,7
+Thailand,ASEAN member,4,Apr,Coal,17.7,2.894,7
+Thailand,ASEAN member,5,May,Coal,18.1,3.086,7
+Thailand,ASEAN member,6,Jun,Coal,18.4,2.927,7
+Thailand,ASEAN member,7,Jul,Coal,19.0,2.966,7
+Thailand,ASEAN member,8,Aug,Coal,19.7,2.966,7
+Thailand,ASEAN member,9,Sep,Coal,19.7,2.837,7
+Thailand,ASEAN member,10,Oct,Coal,20.4,3.034,7
+Thailand,ASEAN member,11,Nov,Coal,19.1,2.844,7
+Thailand,ASEAN member,12,Dec,Coal,18.0,2.538,7
+Thailand,ASEAN member,1,Jan,Gas,63.2,9.256,7
+Thailand,ASEAN member,2,Feb,Gas,64.5,9.496,7
+Thailand,ASEAN member,3,Mar,Gas,66.8,11.463,7
+Thailand,ASEAN member,4,Apr,Gas,66.8,11.033,7
+Thailand,ASEAN member,5,May,Gas,67.4,11.616,7
+Thailand,ASEAN member,6,Jun,Gas,66.4,10.666,7
+Thailand,ASEAN member,7,Jul,Gas,65.4,10.253,7
+Thailand,ASEAN member,8,Aug,Gas,64.2,9.778,7
+Thailand,ASEAN member,9,Sep,Gas,66.0,9.495,7
+Thailand,ASEAN member,10,Oct,Gas,65.9,9.859,7
+Thailand,ASEAN member,11,Nov,Gas,66.4,9.927,7
+Thailand,ASEAN member,12,Dec,Gas,63.1,8.952,7
+Thailand,ASEAN member,1,Jan,Hydro,4.0,0.589,7
+Thailand,ASEAN member,2,Feb,Hydro,3.9,0.578,7
+Thailand,ASEAN member,3,Mar,Hydro,3.7,0.633,7
+Thailand,ASEAN member,4,Apr,Hydro,3.6,0.599,7
+Thailand,ASEAN member,5,May,Hydro,3.4,0.590,7
+Thailand,ASEAN member,6,Jun,Hydro,3.2,0.516,7
+Thailand,ASEAN member,7,Jul,Hydro,3.0,0.467,7
+Thailand,ASEAN member,8,Aug,Hydro,3.1,0.467,7
+Thailand,ASEAN member,9,Sep,Hydro,2.6,0.378,7
+Thailand,ASEAN member,10,Oct,Hydro,2.3,0.341,7
+Thailand,ASEAN member,11,Nov,Hydro,2.6,0.394,7
+Thailand,ASEAN member,12,Dec,Hydro,3.7,0.536,7
+Thailand,ASEAN member,1,Jan,Solar,3.5,0.507,7
+Thailand,ASEAN member,2,Feb,Solar,3.0,0.449,7
+Thailand,ASEAN member,3,Mar,Solar,3.1,0.535,7
+Thailand,ASEAN member,4,Apr,Solar,2.9,0.482,7
+Thailand,ASEAN member,5,May,Solar,2.7,0.457,7
+Thailand,ASEAN member,6,Jun,Solar,3.0,0.483,7
+Thailand,ASEAN member,7,Jul,Solar,3.0,0.470,7
+Thailand,ASEAN member,8,Aug,Solar,3.0,0.455,7
+Thailand,ASEAN member,9,Sep,Solar,2.7,0.392,7
+Thailand,ASEAN member,10,Oct,Solar,3.1,0.466,7
+Thailand,ASEAN member,11,Nov,Solar,3.2,0.480,7
+Thailand,ASEAN member,12,Dec,Solar,3.8,0.542,7
+Thailand,ASEAN member,1,Jan,Wind,2.2,0.323,7
+Thailand,ASEAN member,2,Feb,Wind,1.9,0.272,7
+Thailand,ASEAN member,3,Mar,Wind,1.3,0.220,7
+Thailand,ASEAN member,4,Apr,Wind,1.6,0.255,7
+Thailand,ASEAN member,5,May,Wind,1.4,0.239,7
+Thailand,ASEAN member,6,Jun,Wind,1.9,0.311,7
+Thailand,ASEAN member,7,Jul,Wind,2.3,0.354,7
+Thailand,ASEAN member,8,Aug,Wind,2.1,0.319,7
+Thailand,ASEAN member,9,Sep,Wind,1.7,0.245,7
+Thailand,ASEAN member,10,Oct,Wind,1.6,0.237,7
+Thailand,ASEAN member,11,Nov,Wind,2.4,0.360,7
+Thailand,ASEAN member,12,Dec,Wind,3.1,0.439,7
+Vietnam,ASEAN member,1,Jan,Clean,33.4,6.728,7
+Vietnam,ASEAN member,2,Feb,Clean,36.8,7.085,7
+Vietnam,ASEAN member,3,Mar,Clean,31.0,6.993,7
+Vietnam,ASEAN member,4,Apr,Clean,30.0,6.812,7
+Vietnam,ASEAN member,5,May,Clean,33.4,8.045,7
+Vietnam,ASEAN member,6,Jun,Clean,40.7,10.073,7
+Vietnam,ASEAN member,7,Jul,Clean,47.6,11.962,7
+Vietnam,ASEAN member,8,Aug,Clean,53.6,13.105,7
+Vietnam,ASEAN member,9,Sep,Clean,52.3,11.709,7
+Vietnam,ASEAN member,10,Oct,Clean,51.7,11.721,7
+Vietnam,ASEAN member,11,Nov,Clean,45.7,10.733,7
+Vietnam,ASEAN member,12,Dec,Clean,43.2,10.081,7
+Vietnam,ASEAN member,1,Jan,Coal,51.9,10.339,7
+Vietnam,ASEAN member,2,Feb,Coal,50.8,9.825,7
+Vietnam,ASEAN member,3,Mar,Coal,56.2,12.574,7
+Vietnam,ASEAN member,4,Apr,Coal,56.3,12.711,7
+Vietnam,ASEAN member,5,May,Coal,55.1,13.268,7
+Vietnam,ASEAN member,6,Jun,Coal,47.3,11.473,7
+Vietnam,ASEAN member,7,Jul,Coal,42.3,10.384,7
+Vietnam,ASEAN member,8,Aug,Coal,37.3,9.022,7
+Vietnam,ASEAN member,9,Sep,Coal,38.8,8.567,7
+Vietnam,ASEAN member,10,Oct,Coal,38.8,8.736,7
+Vietnam,ASEAN member,11,Nov,Coal,42.6,10.000,7
+Vietnam,ASEAN member,12,Dec,Coal,45.3,10.588,7
+Vietnam,ASEAN member,1,Jan,Gas,14.0,2.689,7
+Vietnam,ASEAN member,2,Feb,Gas,12.2,2.314,7
+Vietnam,ASEAN member,3,Mar,Gas,12.4,2.622,7
+Vietnam,ASEAN member,4,Apr,Gas,13.6,2.961,7
+Vietnam,ASEAN member,5,May,Gas,10.9,2.541,7
+Vietnam,ASEAN member,6,Jun,Gas,11.5,2.710,7
+Vietnam,ASEAN member,7,Jul,Gas,10.0,2.388,7
+Vietnam,ASEAN member,8,Aug,Gas,9.0,2.082,7
+Vietnam,ASEAN member,9,Sep,Gas,8.7,1.884,7
+Vietnam,ASEAN member,10,Oct,Gas,9.2,2.000,7
+Vietnam,ASEAN member,11,Nov,Gas,11.4,2.662,7
+Vietnam,ASEAN member,12,Dec,Gas,11.1,2.532,7
+Vietnam,ASEAN member,1,Jan,Hydro,20.6,4.111,7
+Vietnam,ASEAN member,2,Feb,Hydro,25.2,4.820,7
+Vietnam,ASEAN member,3,Mar,Hydro,19.2,4.207,7
+Vietnam,ASEAN member,4,Apr,Hydro,20.5,4.566,7
+Vietnam,ASEAN member,5,May,Hydro,24.2,5.778,7
+Vietnam,ASEAN member,6,Jun,Hydro,31.5,7.761,7
+Vietnam,ASEAN member,7,Jul,Hydro,37.9,9.474,7
+Vietnam,ASEAN member,8,Aug,Hydro,43.1,10.514,7
+Vietnam,ASEAN member,9,Sep,Hydro,43.0,9.599,7
+Vietnam,ASEAN member,10,Oct,Hydro,43.0,9.708,7
+Vietnam,ASEAN member,11,Nov,Hydro,35.5,8.293,7
+Vietnam,ASEAN member,12,Dec,Hydro,32.3,7.473,7
+Vietnam,ASEAN member,1,Jan,Solar,7.9,1.616,7
+Vietnam,ASEAN member,2,Feb,Solar,7.9,1.533,7
+Vietnam,ASEAN member,3,Mar,Solar,8.9,2.101,7
+Vietnam,ASEAN member,4,Apr,Solar,7.8,1.834,7
+Vietnam,ASEAN member,5,May,Solar,7.8,1.914,7
+Vietnam,ASEAN member,6,Jun,Solar,7.4,1.849,7
+Vietnam,ASEAN member,7,Jul,Solar,7.3,1.848,7
+Vietnam,ASEAN member,8,Aug,Solar,8.5,2.088,7
+Vietnam,ASEAN member,9,Sep,Solar,7.1,1.598,7
+Vietnam,ASEAN member,10,Oct,Solar,7.1,1.620,7
+Vietnam,ASEAN member,11,Nov,Solar,6.5,1.548,7
+Vietnam,ASEAN member,12,Dec,Solar,7.2,1.707,7
+Vietnam,ASEAN member,1,Jan,Wind,4.8,1.001,7
+Vietnam,ASEAN member,2,Feb,Wind,3.7,0.732,7
+Vietnam,ASEAN member,3,Mar,Wind,2.8,0.684,7
+Vietnam,ASEAN member,4,Apr,Wind,1.7,0.412,7
+Vietnam,ASEAN member,5,May,Wind,1.4,0.353,7
+Vietnam,ASEAN member,6,Jun,Wind,1.8,0.463,7
+Vietnam,ASEAN member,7,Jul,Wind,2.4,0.641,7
+Vietnam,ASEAN member,8,Aug,Wind,1.9,0.504,7
+Vietnam,ASEAN member,9,Sep,Wind,2.2,0.511,7
+Vietnam,ASEAN member,10,Oct,Wind,1.6,0.393,7
+Vietnam,ASEAN member,11,Nov,Wind,3.7,0.892,7
+Vietnam,ASEAN member,12,Dec,Wind,3.7,0.901,7
+World,Benchmark,1,Jan,Clean,36.5,884.931,7
+World,Benchmark,2,Feb,Clean,39.5,846.008,7
+World,Benchmark,3,Mar,Clean,40.1,923.986,7
+World,Benchmark,4,Apr,Clean,41.6,898.048,7
+World,Benchmark,5,May,Clean,42.0,952.212,7
+World,Benchmark,6,Jun,Clean,40.1,954.287,7
+World,Benchmark,7,Jul,Clean,38.3,1000.843,7
+World,Benchmark,8,Aug,Clean,37.5,979.394,7
+World,Benchmark,9,Sep,Clean,39.0,922.757,7
+World,Benchmark,10,Oct,Clean,40.3,923.900,7
+World,Benchmark,11,Nov,Clean,39.2,894.398,7
+World,Benchmark,12,Dec,Clean,37.7,936.665,7
+World,Benchmark,1,Jan,Coal,38.1,920.097,7
+World,Benchmark,2,Feb,Coal,35.2,751.904,7
+World,Benchmark,3,Mar,Coal,35.6,817.568,7
+World,Benchmark,4,Apr,Coal,34.3,737.771,7
+World,Benchmark,5,May,Coal,33.3,751.772,7
+World,Benchmark,6,Jun,Coal,33.8,800.554,7
+World,Benchmark,7,Jul,Coal,34.7,902.305,7
+World,Benchmark,8,Aug,Coal,35.4,917.807,7
+World,Benchmark,9,Sep,Coal,34.3,807.931,7
+World,Benchmark,10,Oct,Coal,33.9,772.398,7
+World,Benchmark,11,Nov,Coal,35.6,808.302,7
+World,Benchmark,12,Dec,Coal,37.4,925.145,7
+World,Benchmark,1,Jan,Gas,21.7,523.839,7
+World,Benchmark,2,Feb,Gas,22.0,468.528,7
+World,Benchmark,3,Mar,Gas,21.6,496.184,7
+World,Benchmark,4,Apr,Gas,21.5,461.348,7
+World,Benchmark,5,May,Gas,22.0,496.398,7
+World,Benchmark,6,Jun,Gas,23.3,550.428,7
+World,Benchmark,7,Jul,Gas,24.2,627.134,7
+World,Benchmark,8,Aug,Gas,24.2,628.838,7
+World,Benchmark,9,Sep,Gas,23.7,558.159,7
+World,Benchmark,10,Oct,Gas,23.0,523.333,7
+World,Benchmark,11,Nov,Gas,22.1,500.775,7
+World,Benchmark,12,Dec,Gas,21.2,523.446,7
+World,Benchmark,1,Jan,Hydro,13.3,322.286,7
+World,Benchmark,2,Feb,Hydro,14.4,306.179,7
+World,Benchmark,3,Mar,Hydro,14.4,330.309,7
+World,Benchmark,4,Apr,Hydro,15.2,325.812,7
+World,Benchmark,5,May,Hydro,16.3,367.989,7
+World,Benchmark,6,Jun,Hydro,16.4,388.243,7
+World,Benchmark,7,Jul,Hydro,16.0,415.106,7
+World,Benchmark,8,Aug,Hydro,15.6,405.442,7
+World,Benchmark,9,Sep,Hydro,15.8,372.553,7
+World,Benchmark,10,Oct,Hydro,15.6,355.691,7
+World,Benchmark,11,Nov,Hydro,14.2,321.461,7
+World,Benchmark,12,Dec,Hydro,13.2,326.683,7
+World,Benchmark,1,Jan,Solar,3.4,84.701,7
+World,Benchmark,2,Feb,Solar,4.3,95.571,7
+World,Benchmark,3,Mar,Solar,5.2,122.658,7
+World,Benchmark,4,Apr,Solar,6.1,135.358,7
+World,Benchmark,5,May,Solar,6.4,149.210,7
+World,Benchmark,6,Jun,Solar,6.2,151.580,7
+World,Benchmark,7,Jul,Solar,5.8,156.168,7
+World,Benchmark,8,Aug,Solar,5.8,154.873,7
+World,Benchmark,9,Sep,Solar,5.7,136.920,7
+World,Benchmark,10,Oct,Solar,5.3,123.494,7
+World,Benchmark,11,Nov,Solar,4.5,105.702,7
+World,Benchmark,12,Dec,Solar,4.0,100.808,7
+World,Benchmark,1,Jan,Wind,7.4,180.433,7
+World,Benchmark,2,Feb,Wind,8.1,175.627,7
+World,Benchmark,3,Mar,Wind,8.2,190.991,7
+World,Benchmark,4,Apr,Wind,8.1,177.333,7
+World,Benchmark,5,May,Wind,7.5,170.896,7
+World,Benchmark,6,Jun,Wind,6.3,150.702,7
+World,Benchmark,7,Jul,Wind,5.7,150.151,7
+World,Benchmark,8,Aug,Wind,5.3,140.135,7
+World,Benchmark,9,Sep,Wind,6.2,147.301,7
+World,Benchmark,10,Oct,Wind,7.7,176.356,7
+World,Benchmark,11,Nov,Wind,8.3,191.596,7
+World,Benchmark,12,Dec,Wind,8.3,207.617,7

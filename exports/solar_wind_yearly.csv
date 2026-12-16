@@ -1,0 +1,443 @@
+area,area_role,year,source,generation_twh,capacity_gw,capacity_added_gw,capacity_factor_pct
+ASEAN,Benchmark,2010,Solar,0.135,0.08,0.020,22.0
+ASEAN,Benchmark,2011,Solar,0.171,0.11,0.030,20.5
+ASEAN,Benchmark,2012,Solar,0.584,0.46,0.350,23.4
+ASEAN,Benchmark,2013,Solar,1.49,1.01,0.550,23.1
+ASEAN,Benchmark,2014,Solar,2.274,1.6,0.590,19.9
+ASEAN,Benchmark,2015,Solar,2.894,1.99,0.390,18.4
+ASEAN,Benchmark,2016,Solar,5.188,3.78,1.790,20.5
+ASEAN,Benchmark,2017,Solar,6.421,4.26,0.480,18.2
+ASEAN,Benchmark,2018,Solar,7.001,4.84,0.580,17.6
+ASEAN,Benchmark,2019,Solar,13.676,10.51,5.670,20.3
+ASEAN,Benchmark,2020,Solar,21.308,23.17,12.660,14.4
+ASEAN,Benchmark,2021,Solar,38.549,23.99,0.820,18.7
+ASEAN,Benchmark,2022,Solar,41.745,25.33,1.340,19.3
+ASEAN,Benchmark,2023,Solar,48.923,28.39,3.060,20.8
+ASEAN,Benchmark,2024,Solar,60.538,31.52,3.130,23.1
+ASEAN,Benchmark,2025,Solar,69.083,38.86,7.340,22.4
+ASEAN,Benchmark,2010,Wind,0.108,0.07,0.020,20.5
+ASEAN,Benchmark,2011,Wind,0.14,0.07,0.000,22.8
+ASEAN,Benchmark,2012,Wind,0.142,0.18,0.110,13.0
+ASEAN,Benchmark,2013,Wind,0.49,0.31,0.130,22.8
+ASEAN,Benchmark,2014,Wind,0.615,0.62,0.310,15.1
+ASEAN,Benchmark,2015,Wind,1.203,0.8,0.180,19.3
+ASEAN,Benchmark,2016,Wind,1.57,1.1,0.300,18.9
+ASEAN,Benchmark,2017,Wind,2.549,1.26,0.160,24.7
+ASEAN,Benchmark,2018,Wind,3.468,1.91,0.650,25.0
+ASEAN,Benchmark,2019,Wind,5.918,2.48,0.570,30.8
+ASEAN,Benchmark,2020,Wind,5.707,2.62,0.140,25.5
+ASEAN,Benchmark,2021,Wind,8.61,6.26,3.640,22.1
+ASEAN,Benchmark,2022,Wind,13.543,7.21,0.950,23.0
+ASEAN,Benchmark,2023,Wind,16.936,8.03,0.820,25.4
+ASEAN,Benchmark,2024,Wind,18.217,8.32,0.290,25.4
+ASEAN,Benchmark,2025,Wind,20.064,9.6,1.280,25.6
+Asia,Benchmark,2010,Solar,5.835,5.54,1.820,14.4
+Asia,Benchmark,2011,Solar,10.152,9.71,4.170,15.2
+Asia,Benchmark,2012,Solar,15.157,16.28,6.570,13.3
+Asia,Benchmark,2013,Solar,28.555,36.25,19.970,12.4
+Asia,Benchmark,2014,Solar,57.978,60.61,24.360,13.7
+Asia,Benchmark,2015,Solar,89.851,90.37,29.760,13.6
+Asia,Benchmark,2016,Solar,135.061,140.21,49.840,13.4
+Asia,Benchmark,2017,Solar,211.129,211.55,71.340,13.7
+Asia,Benchmark,2018,Solar,297.317,275.82,64.270,13.9
+Asia,Benchmark,2019,Solar,376.569,331.29,55.470,14.2
+Asia,Benchmark,2020,Solar,454.098,412.44,81.150,13.9
+Asia,Benchmark,2021,Solar,568.757,489.26,76.820,14.4
+Asia,Benchmark,2022,Solar,721.179,600.95,111.690,15.1
+Asia,Benchmark,2023,Solar,920.773,842.9,241.950,14.6
+Asia,Benchmark,2024,Solar,1234.297,1160.13,317.230,14.1
+Asia,Benchmark,2025,Solar,1668.418,1531.69,371.560,14.2
+Asia,Benchmark,2010,Wind,74.803,46.07,14.780,22.1
+Asia,Benchmark,2011,Wind,105.117,66.03,19.960,21.4
+Asia,Benchmark,2012,Wind,137.831,82.84,16.810,21.1
+Asia,Benchmark,2013,Wind,177.368,99.56,16.720,22.2
+Asia,Benchmark,2014,Wind,202.716,124.38,24.820,20.7
+Asia,Benchmark,2015,Wind,229.058,161.82,37.440,18.3
+Asia,Benchmark,2016,Wind,296.519,184.15,22.330,19.6
+Asia,Benchmark,2017,Wind,372.971,204.98,20.830,21.9
+Asia,Benchmark,2018,Wind,445.476,229.07,24.090,23.4
+Asia,Benchmark,2019,Wind,491.186,257.76,28.690,23.0
+Asia,Benchmark,2020,Wind,551.437,332.03,74.270,21.3
+Asia,Benchmark,2021,Wind,754.398,384.89,52.860,24.0
+Asia,Benchmark,2022,Wind,870.712,426.57,41.680,24.5
+Asia,Benchmark,2023,Wind,1014.389,508.63,82.060,24.8
+Asia,Benchmark,2024,Wind,1132.919,594.22,85.590,23.5
+Asia,Benchmark,2025,Wind,1294.71,723.93,129.710,22.4
+Brunei,ASEAN member,2010,Solar,0.0,0.0,0.000,
+Brunei,ASEAN member,2011,Solar,0.0,0.0,0.000,
+Brunei,ASEAN member,2012,Solar,0.0,0.0,0.000,
+Brunei,ASEAN member,2013,Solar,0.0,0.0,0.000,
+Brunei,ASEAN member,2014,Solar,0.0,0.0,0.000,
+Brunei,ASEAN member,2015,Solar,0.002,0.0,0.000,
+Brunei,ASEAN member,2016,Solar,0.002,0.0,0.000,
+Brunei,ASEAN member,2017,Solar,0.002,0.0,0.000,
+Brunei,ASEAN member,2018,Solar,0.002,0.0,0.000,
+Brunei,ASEAN member,2019,Solar,0.002,0.0,0.000,
+Brunei,ASEAN member,2020,Solar,0.002,0.0,0.000,
+Brunei,ASEAN member,2021,Solar,0.005,0.0,0.000,
+Brunei,ASEAN member,2022,Solar,0.008,0.0,0.000,
+Brunei,ASEAN member,2023,Solar,0.008,0.01,0.010,
+Brunei,ASEAN member,2024,Solar,0.009,0.01,0.000,
+Brunei,ASEAN member,2010,Wind,0.0,0.0,0.000,
+Brunei,ASEAN member,2011,Wind,0.0,0.0,0.000,
+Brunei,ASEAN member,2012,Wind,0.0,0.0,0.000,
+Brunei,ASEAN member,2013,Wind,0.0,0.0,0.000,
+Brunei,ASEAN member,2014,Wind,0.0,0.0,0.000,
+Brunei,ASEAN member,2015,Wind,0.0,0.0,0.000,
+Brunei,ASEAN member,2016,Wind,0.0,0.0,0.000,
+Brunei,ASEAN member,2017,Wind,0.0,0.0,0.000,
+Brunei,ASEAN member,2018,Wind,0.0,0.0,0.000,
+Brunei,ASEAN member,2019,Wind,0.0,0.0,0.000,
+Brunei,ASEAN member,2020,Wind,0.0,0.0,0.000,
+Brunei,ASEAN member,2021,Wind,0.0,0.0,0.000,
+Brunei,ASEAN member,2022,Wind,0.0,0.0,0.000,
+Brunei,ASEAN member,2023,Wind,0.0,0.0,0.000,
+Brunei,ASEAN member,2024,Wind,0.0,0.0,0.000,
+Cambodia,ASEAN member,2010,Solar,0.0,0.0,0.000,
+Cambodia,ASEAN member,2011,Solar,0.0,0.0,0.000,
+Cambodia,ASEAN member,2012,Solar,0.0,0.0,0.000,
+Cambodia,ASEAN member,2013,Solar,0.0,0.01,0.010,
+Cambodia,ASEAN member,2014,Solar,0.0,0.01,0.000,
+Cambodia,ASEAN member,2015,Solar,0.0,0.01,0.000,
+Cambodia,ASEAN member,2016,Solar,0.0,0.02,0.010,
+Cambodia,ASEAN member,2017,Solar,0.0,0.03,0.010,
+Cambodia,ASEAN member,2018,Solar,0.02,0.04,0.010,
+Cambodia,ASEAN member,2019,Solar,0.09,0.14,0.100,11.4
+Cambodia,ASEAN member,2020,Solar,0.29,0.33,0.190,14.1
+Cambodia,ASEAN member,2021,Solar,0.61,0.4,0.070,19.1
+Cambodia,ASEAN member,2022,Solar,0.7,0.48,0.080,18.2
+Cambodia,ASEAN member,2023,Solar,0.82,0.49,0.010,19.3
+Cambodia,ASEAN member,2024,Solar,1.07,0.97,0.480,16.7
+Cambodia,ASEAN member,2025,Solar,1.89,1.48,0.510,17.6
+China,Benchmark,2010,Solar,0.701,1.02,0.610,11.2
+China,Benchmark,2011,Solar,2.61,3.11,2.090,14.4
+China,Benchmark,2012,Solar,3.595,6.72,3.610,8.3
+China,Benchmark,2013,Solar,8.374,17.76,11.040,7.8
+China,Benchmark,2014,Solar,23.512,28.4,10.640,11.6
+China,Benchmark,2015,Solar,39.481,43.55,15.150,12.5
+China,Benchmark,2016,Solar,66.528,77.82,34.270,12.5
+China,Benchmark,2017,Solar,117.8,130.83,53.010,12.9
+China,Benchmark,2018,Solar,176.9,175.26,44.430,13.2
+China,Benchmark,2019,Solar,224.0,204.97,29.710,13.5
+China,Benchmark,2020,Solar,261.1,253.86,48.890,13.0
+China,Benchmark,2021,Solar,327.0,306.97,53.110,13.3
+China,Benchmark,2022,Solar,427.27,393.03,86.060,13.9
+China,Benchmark,2023,Solar,584.15,609.92,216.890,13.3
+China,Benchmark,2024,Solar,839.04,887.1,277.180,12.8
+China,Benchmark,2025,Solar,1173.24,1202.18,315.080,12.8
+China,Benchmark,2010,Wind,49.4,29.63,12.030,23.9
+China,Benchmark,2011,Wind,74.1,46.35,16.720,22.3
+China,Benchmark,2012,Wind,103.05,61.6,15.250,21.8
+China,Benchmark,2013,Wind,138.264,76.73,15.130,22.8
+China,Benchmark,2014,Wind,159.763,96.82,20.090,21.0
+China,Benchmark,2015,Wind,185.591,131.05,34.230,18.6
+China,Benchmark,2016,Wind,240.86,148.52,17.470,19.7
+China,Benchmark,2017,Wind,304.6,164.37,15.850,22.2
+China,Benchmark,2018,Wind,365.8,184.66,20.290,23.9
+China,Benchmark,2019,Wind,405.3,209.58,24.920,23.5
+China,Benchmark,2020,Wind,466.5,281.99,72.410,21.7
+China,Benchmark,2021,Wind,655.8,328.97,46.980,24.5
+China,Benchmark,2022,Wind,762.67,365.96,36.990,25.1
+China,Benchmark,2023,Wind,885.87,441.89,75.930,25.0
+China,Benchmark,2024,Wind,997.04,521.27,79.380,23.6
+China,Benchmark,2025,Wind,1127.92,640.63,119.360,22.2
+India,Benchmark,2010,Solar,0.113,0.07,0.030,23.5
+India,Benchmark,2011,Solar,0.827,0.57,0.500,29.5
+India,Benchmark,2012,Solar,2.099,0.99,0.420,30.7
+India,Benchmark,2013,Solar,3.433,1.6,0.610,30.3
+India,Benchmark,2014,Solar,4.909,3.78,2.180,20.8
+India,Benchmark,2015,Solar,7.093,5.7,1.920,17.1
+India,Benchmark,2016,Solar,12.203,9.98,4.280,17.8
+India,Benchmark,2017,Solar,22.365,18.26,8.280,18.1
+India,Benchmark,2018,Solar,37.451,27.48,9.220,18.7
+India,Benchmark,2019,Solar,48.952,35.25,7.770,17.8
+India,Benchmark,2020,Solar,63.034,39.71,4.460,19.2
+India,Benchmark,2021,Solar,75.516,49.98,10.270,19.2
+India,Benchmark,2022,Solar,105.859,63.48,13.500,21.3
+India,Benchmark,2023,Solar,125.514,73.05,9.570,21.0
+India,Benchmark,2024,Solar,153.167,98.48,25.430,20.4
+India,Benchmark,2025,Solar,206.101,135.5,37.020,20.1
+India,Benchmark,2010,Wind,19.456,13.18,2.250,18.4
+India,Benchmark,2011,Wind,23.952,16.18,3.000,18.6
+India,Benchmark,2012,Wind,27.433,17.3,1.120,18.7
+India,Benchmark,2013,Wind,30.007,18.42,1.120,19.2
+India,Benchmark,2014,Wind,33.455,22.47,4.050,18.7
+India,Benchmark,2015,Wind,32.741,25.09,2.620,15.7
+India,Benchmark,2016,Wind,43.453,28.7,3.610,18.4
+India,Benchmark,2017,Wind,52.629,32.85,4.150,19.5
+India,Benchmark,2018,Wind,60.311,35.29,2.440,20.2
+India,Benchmark,2019,Wind,63.314,37.51,2.220,19.9
+India,Benchmark,2020,Wind,60.427,38.56,1.050,18.1
+India,Benchmark,2021,Wind,68.094,40.07,1.510,19.8
+India,Benchmark,2022,Wind,70.045,41.93,1.860,19.5
+India,Benchmark,2023,Wind,82.106,44.74,2.810,21.6
+India,Benchmark,2024,Wind,81.544,48.16,3.420,20.0
+India,Benchmark,2025,Wind,104.007,54.51,6.350,23.1
+Indonesia,ASEAN member,2010,Solar,0.071,0.01,0.000,
+Indonesia,ASEAN member,2011,Solar,0.071,0.02,0.010,
+Indonesia,ASEAN member,2012,Solar,0.073,0.03,0.010,
+Indonesia,ASEAN member,2013,Solar,0.076,0.04,0.010,
+Indonesia,ASEAN member,2014,Solar,0.077,0.04,0.000,
+Indonesia,ASEAN member,2015,Solar,0.075,0.08,0.040,14.3
+Indonesia,ASEAN member,2016,Solar,0.091,0.09,0.010,12.2
+Indonesia,ASEAN member,2017,Solar,0.099,0.1,0.010,11.9
+Indonesia,ASEAN member,2018,Solar,0.16,0.07,-0.030,21.5
+Indonesia,ASEAN member,2019,Solar,0.188,0.16,0.090,18.7
+Indonesia,ASEAN member,2020,Solar,0.241,0.17,0.010,16.7
+Indonesia,ASEAN member,2021,Solar,0.263,0.22,0.050,15.4
+Indonesia,ASEAN member,2022,Solar,0.514,0.31,0.090,22.1
+Indonesia,ASEAN member,2023,Solar,0.783,0.63,0.320,19.0
+Indonesia,ASEAN member,2024,Solar,1.421,0.94,0.310,20.7
+Indonesia,ASEAN member,2025,Solar,1.592,,,
+Indonesia,ASEAN member,2010,Wind,0.004,0.0,0.000,
+Indonesia,ASEAN member,2011,Wind,0.005,0.0,0.000,
+Indonesia,ASEAN member,2012,Wind,0.005,0.0,0.000,
+Indonesia,ASEAN member,2013,Wind,0.0,0.0,0.000,
+Indonesia,ASEAN member,2014,Wind,0.0,0.0,0.000,
+Indonesia,ASEAN member,2015,Wind,0.004,0.0,0.000,
+Indonesia,ASEAN member,2016,Wind,0.006,0.0,0.000,
+Indonesia,ASEAN member,2017,Wind,0.0,0.0,0.000,
+Indonesia,ASEAN member,2018,Wind,0.19,0.14,0.140,31.0
+Indonesia,ASEAN member,2019,Wind,0.484,0.15,0.010,38.1
+Indonesia,ASEAN member,2020,Wind,0.475,0.15,0.000,36.1
+Indonesia,ASEAN member,2021,Wind,0.437,0.15,0.000,33.3
+Indonesia,ASEAN member,2022,Wind,0.356,0.15,0.000,27.1
+Indonesia,ASEAN member,2023,Wind,0.481,0.15,0.000,36.6
+Indonesia,ASEAN member,2024,Wind,0.467,0.15,0.000,35.5
+Indonesia,ASEAN member,2025,Wind,0.384,,,
+Laos,ASEAN member,2010,Solar,0.0,0.0,0.000,
+Laos,ASEAN member,2011,Solar,0.0,0.0,0.000,
+Laos,ASEAN member,2012,Solar,0.0,0.0,0.000,
+Laos,ASEAN member,2013,Solar,0.0,0.0,0.000,
+Laos,ASEAN member,2014,Solar,0.0,0.0,0.000,
+Laos,ASEAN member,2015,Solar,0.0,0.0,0.000,
+Laos,ASEAN member,2016,Solar,0.0,0.0,0.000,
+Laos,ASEAN member,2017,Solar,0.01,0.01,0.010,
+Laos,ASEAN member,2018,Solar,0.02,0.03,0.020,
+Laos,ASEAN member,2019,Solar,0.04,0.03,0.000,
+Laos,ASEAN member,2020,Solar,0.058,0.04,0.010,
+Laos,ASEAN member,2021,Solar,0.076,0.06,0.020,17.4
+Laos,ASEAN member,2022,Solar,0.086,0.06,0.000,16.4
+Laos,ASEAN member,2023,Solar,0.087,0.06,0.000,16.6
+Laos,ASEAN member,2024,Solar,0.088,0.06,0.000,16.7
+Laos,ASEAN member,2010,Wind,0.0,0.0,0.000,
+Laos,ASEAN member,2011,Wind,0.0,0.0,0.000,
+Laos,ASEAN member,2012,Wind,0.0,0.0,0.000,
+Laos,ASEAN member,2013,Wind,0.0,0.0,0.000,
+Laos,ASEAN member,2014,Wind,0.0,0.0,0.000,
+Laos,ASEAN member,2015,Wind,0.0,0.0,0.000,
+Laos,ASEAN member,2016,Wind,0.0,0.0,0.000,
+Laos,ASEAN member,2017,Wind,0.0,0.0,0.000,
+Laos,ASEAN member,2018,Wind,0.0,0.0,0.000,
+Laos,ASEAN member,2019,Wind,0.0,0.0,0.000,
+Laos,ASEAN member,2020,Wind,0.0,0.0,0.000,
+Laos,ASEAN member,2021,Wind,0.0,0.0,0.000,
+Laos,ASEAN member,2022,Wind,0.0,0.0,0.000,
+Laos,ASEAN member,2023,Wind,0.0,0.0,0.000,
+Laos,ASEAN member,2024,Wind,0.0,0.0,0.000,
+Malaysia,ASEAN member,2010,Solar,0.0,0.0,0.000,
+Malaysia,ASEAN member,2011,Solar,0.0,0.0,0.000,
+Malaysia,ASEAN member,2012,Solar,0.007,0.03,0.030,
+Malaysia,ASEAN member,2013,Solar,0.141,0.12,0.090,21.5
+Malaysia,ASEAN member,2014,Solar,0.227,0.17,0.050,17.9
+Malaysia,ASEAN member,2015,Solar,0.273,0.22,0.050,16.0
+Malaysia,ASEAN member,2016,Solar,0.31,0.29,0.070,13.9
+Malaysia,ASEAN member,2017,Solar,0.33,0.33,0.040,12.2
+Malaysia,ASEAN member,2018,Solar,0.632,0.48,0.150,17.8
+Malaysia,ASEAN member,2019,Solar,1.459,0.83,0.350,25.4
+Malaysia,ASEAN member,2020,Solar,2.059,1.48,0.650,20.4
+Malaysia,ASEAN member,2021,Solar,2.139,1.58,0.100,16.0
+Malaysia,ASEAN member,2022,Solar,3.412,2.13,0.550,21.0
+Malaysia,ASEAN member,2023,Solar,4.403,2.42,0.290,22.1
+Malaysia,ASEAN member,2024,Solar,6.369,3.07,0.650,26.5
+Malaysia,ASEAN member,2025,Solar,8.251,3.07,0.000,30.7
+Malaysia,ASEAN member,2010,Wind,0.0,0.0,0.000,
+Malaysia,ASEAN member,2011,Wind,0.0,0.0,0.000,
+Malaysia,ASEAN member,2012,Wind,0.0,0.0,0.000,
+Malaysia,ASEAN member,2013,Wind,0.0,0.0,0.000,
+Malaysia,ASEAN member,2014,Wind,0.0,0.0,0.000,
+Malaysia,ASEAN member,2015,Wind,0.0,0.0,0.000,
+Malaysia,ASEAN member,2016,Wind,0.0,0.0,0.000,
+Malaysia,ASEAN member,2017,Wind,0.0,0.0,0.000,
+Malaysia,ASEAN member,2018,Wind,0.0,0.0,0.000,
+Malaysia,ASEAN member,2019,Wind,0.0,0.0,0.000,
+Malaysia,ASEAN member,2020,Wind,0.0,0.0,0.000,
+Malaysia,ASEAN member,2021,Wind,0.0,0.0,0.000,
+Malaysia,ASEAN member,2022,Wind,0.0,0.0,0.000,
+Malaysia,ASEAN member,2023,Wind,0.0,0.0,0.000,
+Malaysia,ASEAN member,2024,Wind,0.0,0.0,0.000,
+Malaysia,ASEAN member,2025,Wind,0.0,0.0,0.000,
+Myanmar,ASEAN member,2010,Solar,0.0,0.0,0.000,
+Myanmar,ASEAN member,2011,Solar,0.0,0.0,0.000,
+Myanmar,ASEAN member,2012,Solar,0.0,0.0,0.000,
+Myanmar,ASEAN member,2013,Solar,0.01,0.0,0.000,
+Myanmar,ASEAN member,2014,Solar,0.01,0.01,0.010,
+Myanmar,ASEAN member,2015,Solar,0.018,0.02,0.010,
+Myanmar,ASEAN member,2016,Solar,0.035,0.03,0.010,
+Myanmar,ASEAN member,2017,Solar,0.051,0.04,0.010,
+Myanmar,ASEAN member,2018,Solar,0.093,0.05,0.010,
+Myanmar,ASEAN member,2019,Solar,0.164,0.09,0.040,26.7
+Myanmar,ASEAN member,2020,Solar,0.239,0.08,-0.010,32.1
+Myanmar,ASEAN member,2021,Solar,0.302,0.11,0.030,36.3
+Myanmar,ASEAN member,2022,Solar,0.37,0.18,0.070,29.1
+Myanmar,ASEAN member,2023,Solar,0.669,0.18,0.000,42.4
+Myanmar,ASEAN member,2024,Solar,1.25,0.22,0.040,71.3
+Myanmar,ASEAN member,2010,Wind,0.0,0.0,0.000,
+Myanmar,ASEAN member,2011,Wind,0.0,0.0,0.000,
+Myanmar,ASEAN member,2012,Wind,0.0,0.0,0.000,
+Myanmar,ASEAN member,2013,Wind,0.0,0.0,0.000,
+Myanmar,ASEAN member,2014,Wind,0.0,0.0,0.000,
+Myanmar,ASEAN member,2015,Wind,0.0,0.0,0.000,
+Myanmar,ASEAN member,2016,Wind,0.0,0.0,0.000,
+Myanmar,ASEAN member,2017,Wind,0.0,0.0,0.000,
+Myanmar,ASEAN member,2018,Wind,0.0,0.0,0.000,
+Myanmar,ASEAN member,2019,Wind,0.0,0.0,0.000,
+Myanmar,ASEAN member,2020,Wind,0.0,0.0,0.000,
+Myanmar,ASEAN member,2021,Wind,0.0,0.0,0.000,
+Myanmar,ASEAN member,2022,Wind,0.0,0.0,0.000,
+Myanmar,ASEAN member,2023,Wind,0.0,0.0,0.000,
+Myanmar,ASEAN member,2024,Wind,0.0,0.0,0.000,
+Philippines,ASEAN member,2010,Solar,0.0,0.0,0.000,
+Philippines,ASEAN member,2011,Solar,0.0,0.0,0.000,
+Philippines,ASEAN member,2012,Solar,0.0,0.0,0.000,
+Philippines,ASEAN member,2013,Solar,0.0,0.0,0.000,
+Philippines,ASEAN member,2014,Solar,0.02,0.03,0.030,
+Philippines,ASEAN member,2015,Solar,0.14,0.17,0.140,16.0
+Philippines,ASEAN member,2016,Solar,1.1,0.79,0.620,26.2
+Philippines,ASEAN member,2017,Solar,1.257,0.92,0.130,16.8
+Philippines,ASEAN member,2018,Solar,1.374,0.93,0.010,17.0
+Philippines,ASEAN member,2019,Solar,1.577,1.0,0.070,18.7
+Philippines,ASEAN member,2020,Solar,1.884,1.08,0.080,20.7
+Philippines,ASEAN member,2021,Solar,2.222,1.41,0.330,20.4
+Philippines,ASEAN member,2022,Solar,2.896,1.66,0.250,21.5
+Philippines,ASEAN member,2023,Solar,4.683,1.8,0.140,30.9
+Philippines,ASEAN member,2024,Solar,7.037,2.99,1.190,33.5
+Philippines,ASEAN member,2025,Solar,9.193,3.89,0.900,30.5
+Philippines,ASEAN member,2010,Wind,0.06,0.03,0.000,
+Philippines,ASEAN member,2011,Wind,0.09,0.03,0.000,
+Philippines,ASEAN member,2012,Wind,0.08,0.03,0.000,
+Philippines,ASEAN member,2013,Wind,0.07,0.03,0.000,
+Philippines,ASEAN member,2014,Wind,0.15,0.34,0.310,9.3
+Philippines,ASEAN member,2015,Wind,0.75,0.43,0.090,22.2
+Philippines,ASEAN member,2016,Wind,0.98,0.43,0.000,26.0
+Philippines,ASEAN member,2017,Wind,1.09,0.43,0.000,28.9
+Philippines,ASEAN member,2018,Wind,1.15,0.43,0.000,30.5
+Philippines,ASEAN member,2019,Wind,1.04,0.44,0.010,27.3
+Philippines,ASEAN member,2020,Wind,1.03,0.44,0.000,26.7
+Philippines,ASEAN member,2021,Wind,1.28,0.44,0.000,33.2
+Philippines,ASEAN member,2022,Wind,1.06,0.44,0.000,27.5
+Philippines,ASEAN member,2023,Wind,1.35,0.44,0.000,35.0
+Philippines,ASEAN member,2024,Wind,1.5,0.44,0.000,38.9
+Philippines,ASEAN member,2025,Wind,1.464,0.52,0.080,34.8
+Singapore,ASEAN member,2010,Solar,0.0,0.0,0.000,
+Singapore,ASEAN member,2011,Solar,0.0,0.0,0.000,
+Singapore,ASEAN member,2012,Solar,0.0,0.01,0.010,
+Singapore,ASEAN member,2013,Solar,0.0,0.01,0.000,
+Singapore,ASEAN member,2014,Solar,0.0,0.03,0.020,
+Singapore,ASEAN member,2015,Solar,0.0,0.05,0.020,
+Singapore,ASEAN member,2016,Solar,0.09,0.1,0.050,13.7
+Singapore,ASEAN member,2017,Solar,0.12,0.12,0.020,12.5
+Singapore,ASEAN member,2018,Solar,0.14,0.16,0.040,11.4
+Singapore,ASEAN member,2019,Solar,0.19,0.27,0.110,10.1
+Singapore,ASEAN member,2020,Solar,0.3,0.33,0.060,11.4
+Singapore,ASEAN member,2021,Solar,0.4,0.48,0.150,11.3
+Singapore,ASEAN member,2022,Solar,0.67,0.63,0.150,13.8
+Singapore,ASEAN member,2023,Solar,0.935,0.92,0.290,13.8
+Singapore,ASEAN member,2024,Solar,1.278,1.21,0.290,13.7
+Singapore,ASEAN member,2025,Solar,1.637,1.52,0.310,13.7
+Thailand,ASEAN member,2010,Solar,0.058,0.05,0.010,
+Thailand,ASEAN member,2011,Solar,0.094,0.08,0.030,16.5
+Thailand,ASEAN member,2012,Solar,0.498,0.38,0.300,24.7
+Thailand,ASEAN member,2013,Solar,1.257,0.83,0.450,23.7
+Thailand,ASEAN member,2014,Solar,1.933,1.3,0.470,20.7
+Thailand,ASEAN member,2015,Solar,2.378,1.42,0.120,20.0
+Thailand,ASEAN member,2016,Solar,3.553,2.45,1.030,21.0
+Thailand,ASEAN member,2017,Solar,4.543,2.7,0.250,20.1
+Thailand,ASEAN member,2018,Solar,4.537,2.97,0.270,18.3
+Thailand,ASEAN member,2019,Solar,5.146,2.99,0.020,19.7
+Thailand,ASEAN member,2020,Solar,5.031,2.98,-0.010,19.2
+Thailand,ASEAN member,2021,Solar,5.015,3.07,0.090,18.9
+Thailand,ASEAN member,2022,Solar,5.152,3.19,0.120,18.8
+Thailand,ASEAN member,2023,Solar,5.436,3.3,0.110,19.1
+Thailand,ASEAN member,2024,Solar,9.105,3.39,0.090,31.1
+Thailand,ASEAN member,2025,Solar,9.99,6.84,3.450,22.3
+Thailand,ASEAN member,2010,Wind,0.004,0.01,0.000,
+Thailand,ASEAN member,2011,Wind,0.005,0.01,0.000,
+Thailand,ASEAN member,2012,Wind,0.017,0.11,0.100,3.2
+Thailand,ASEAN member,2013,Wind,0.351,0.22,0.110,24.3
+Thailand,ASEAN member,2014,Wind,0.396,0.22,0.000,20.5
+Thailand,ASEAN member,2015,Wind,0.328,0.23,0.010,16.6
+Thailand,ASEAN member,2016,Wind,0.383,0.51,0.280,11.8
+Thailand,ASEAN member,2017,Wind,1.109,0.63,0.120,22.2
+Thailand,ASEAN member,2018,Wind,1.641,1.1,0.470,21.7
+Thailand,ASEAN member,2019,Wind,3.67,1.51,0.410,32.1
+Thailand,ASEAN member,2020,Wind,3.22,1.51,0.000,24.3
+Thailand,ASEAN member,2021,Wind,3.552,1.55,0.040,26.5
+Thailand,ASEAN member,2022,Wind,3.036,1.55,0.000,22.4
+Thailand,ASEAN member,2023,Wind,3.519,1.54,-0.010,26.0
+Thailand,ASEAN member,2024,Wind,3.503,1.54,0.000,26.0
+Thailand,ASEAN member,2025,Wind,3.562,1.54,0.000,26.4
+Vietnam,ASEAN member,2010,Solar,0.006,0.0,0.000,
+Vietnam,ASEAN member,2011,Solar,0.006,0.0,0.000,
+Vietnam,ASEAN member,2012,Solar,0.006,0.0,0.000,
+Vietnam,ASEAN member,2013,Solar,0.006,0.0,0.000,
+Vietnam,ASEAN member,2014,Solar,0.007,0.01,0.010,
+Vietnam,ASEAN member,2015,Solar,0.007,0.01,0.000,
+Vietnam,ASEAN member,2016,Solar,0.005,0.01,0.000,
+Vietnam,ASEAN member,2017,Solar,0.008,0.01,0.000,
+Vietnam,ASEAN member,2018,Solar,0.022,0.1,0.090,4.6
+Vietnam,ASEAN member,2019,Solar,4.818,4.99,4.890,21.6
+Vietnam,ASEAN member,2020,Solar,11.202,16.66,11.670,11.8
+Vietnam,ASEAN member,2021,Solar,27.516,16.66,0.000,18.9
+Vietnam,ASEAN member,2022,Solar,27.935,16.7,0.040,19.1
+Vietnam,ASEAN member,2023,Solar,31.097,18.59,1.890,20.1
+Vietnam,ASEAN member,2024,Solar,32.908,18.67,0.080,20.2
+Vietnam,ASEAN member,2025,Solar,33.848,,,
+Vietnam,ASEAN member,2010,Wind,0.041,0.03,0.020,
+Vietnam,ASEAN member,2011,Wind,0.041,0.03,0.000,
+Vietnam,ASEAN member,2012,Wind,0.041,0.03,0.000,
+Vietnam,ASEAN member,2013,Wind,0.069,0.05,0.020,
+Vietnam,ASEAN member,2014,Wind,0.069,0.05,0.000,15.8
+Vietnam,ASEAN member,2015,Wind,0.121,0.14,0.090,14.5
+Vietnam,ASEAN member,2016,Wind,0.201,0.16,0.020,15.3
+Vietnam,ASEAN member,2017,Wind,0.35,0.2,0.040,22.2
+Vietnam,ASEAN member,2018,Wind,0.487,0.24,0.040,25.3
+Vietnam,ASEAN member,2019,Wind,0.724,0.37,0.130,27.1
+Vietnam,ASEAN member,2020,Wind,0.982,0.52,0.150,25.2
+Vietnam,ASEAN member,2021,Wind,3.341,4.12,3.600,16.4
+Vietnam,ASEAN member,2022,Wind,9.091,5.07,0.950,22.6
+Vietnam,ASEAN member,2023,Wind,11.586,5.89,0.820,24.1
+Vietnam,ASEAN member,2024,Wind,12.747,6.18,0.290,24.1
+Vietnam,ASEAN member,2025,Wind,14.654,,,
+World,Benchmark,2010,Solar,32.278,41.37,17.830,11.4
+World,Benchmark,2011,Solar,63.643,72.5,31.130,12.8
+World,Benchmark,2012,Solar,96.997,102.58,30.080,12.6
+World,Benchmark,2013,Solar,131.792,139.4,36.820,12.4
+World,Benchmark,2014,Solar,197.777,178.53,39.130,14.2
+World,Benchmark,2015,Solar,256.095,226.31,47.780,14.4
+World,Benchmark,2016,Solar,327.496,298.12,71.810,14.3
+World,Benchmark,2017,Solar,444.232,391.77,93.650,14.7
+World,Benchmark,2018,Solar,576.397,487.29,95.520,15.0
+World,Benchmark,2019,Solar,713.546,589.75,102.460,15.1
+World,Benchmark,2020,Solar,871.142,721.12,131.370,15.2
+World,Benchmark,2021,Solar,1073.691,866.02,144.900,15.4
+World,Benchmark,2022,Solar,1355.037,1058.02,192.000,16.1
+World,Benchmark,2023,Solar,1701.752,1422.01,363.990,15.7
+World,Benchmark,2024,Solar,2205.079,1880.37,458.360,15.2
+World,Benchmark,2025,Solar,2874.746,2391.47,511.100,15.4
+World,Benchmark,2010,Wind,346.048,180.84,30.740,23.9
+World,Benchmark,2011,Wind,440.044,220.18,39.340,25.1
+World,Benchmark,2012,Wind,529.309,266.94,46.760,24.8
+World,Benchmark,2013,Wind,634.25,299.76,32.820,25.6
+World,Benchmark,2014,Wind,706.248,349.49,49.730,24.8
+World,Benchmark,2015,Wind,829.843,416.38,66.890,24.7
+World,Benchmark,2016,Wind,960.592,467.31,50.930,24.8
+World,Benchmark,2017,Wind,1139.391,514.94,47.630,26.5
+World,Benchmark,2018,Wind,1268.261,563.48,48.540,26.9
+World,Benchmark,2019,Wind,1421.122,623.04,59.560,27.3
+World,Benchmark,2020,Wind,1591.661,733.24,110.200,26.8
+World,Benchmark,2021,Wind,1856.324,824.16,90.920,27.2
+World,Benchmark,2022,Wind,2105.702,903.02,78.860,27.8
+World,Benchmark,2023,Wind,2317.965,1018.16,115.140,27.5
+World,Benchmark,2024,Wind,2506.231,1132.55,114.390,26.6
+World,Benchmark,2025,Wind,2702.786,1291.23,158.680,25.5

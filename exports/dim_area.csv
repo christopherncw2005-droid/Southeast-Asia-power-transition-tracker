@@ -1,0 +1,16 @@
+area,iso3,area_role,subregion,sort_order
+Indonesia,IDN,ASEAN member,Maritime,1
+Vietnam,VNM,ASEAN member,Mainland,2
+Thailand,THA,ASEAN member,Mainland,3
+Malaysia,MYS,ASEAN member,Maritime,4
+Philippines,PHL,ASEAN member,Maritime,5
+Singapore,SGP,ASEAN member,Maritime,6
+Myanmar,MMR,ASEAN member,Mainland,7
+Laos,LAO,ASEAN member,Mainland,8
+Cambodia,KHM,ASEAN member,Mainland,9
+Brunei,BRN,ASEAN member,Maritime,10
+ASEAN,,Benchmark,,11
+China,CHN,Benchmark,,12
+India,IND,Benchmark,,13
+Asia,,Benchmark,,14
+World,,Benchmark,,15

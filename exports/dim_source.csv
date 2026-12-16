@@ -1,0 +1,18 @@
+source,is_aggregate,source_group,sort_order
+Coal,f,Fossil,1
+Gas,f,Fossil,2
+Other fossil,f,Fossil,3
+Hydro,f,Clean,4
+Bioenergy,f,Clean,5
+Other renewables,f,Clean,6
+Nuclear,f,Clean,7
+Solar,f,Clean,8
+Wind,f,Clean,9
+Net imports,f,Trade,10
+Fossil,t,Aggregate,11
+Clean,t,Aggregate,12
+Renewables,t,Aggregate,13
+Wind and solar,t,Aggregate,14
+"Hydro, bioenergy and other renewables",t,Aggregate,15
+Total generation,t,Aggregate,16
+Demand,t,Aggregate,17

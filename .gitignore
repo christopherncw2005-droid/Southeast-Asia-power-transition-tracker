@@ -1,0 +1,9 @@
+# Raw Ember files are large and re-downloadable (scripts/download_data.*)
+data/raw/*.csv
+
+# Office / Power BI temp files
+~$*
+*.pbix.bak
+
+.DS_Store
+Thumbs.db

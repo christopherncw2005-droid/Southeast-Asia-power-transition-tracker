@@ -1,0 +1,9 @@
+check_name,failing_rows,rows_checked
+Fuels add up to total generation (within 0.01 TWh),0,387
+Clean + fossil = total generation (within 0.01 TWh),0,387
+Total generation + net imports = demand (within 0.01 TWh),0,387
+Fuel shares add up to 100% (within 0.1 points),0,387
+No negative generation for any fuel,0,3057
+Solar and wind with generation have a capacity figure,4,722
+Every ASEAN member has every year 2015-2024,0,100
+Monthly: fuels add up to total generation (within 0.01 TWh),0,1123
